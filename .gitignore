@@ -1,0 +1,26 @@
+# Environment variables — NEVER commit this
+.env
+.env.local
+.env.production
+
+# Database
+prisma/dev.db
+prisma/*.db
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# k6 test screenshots
+k6/reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
